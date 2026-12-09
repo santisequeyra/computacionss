@@ -1,6 +1,16 @@
+const whatsappNumber = "5492215362423";
+
+function whatsappLink(message) {
+  return `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+}
 
 export const LINKS = {
-  whatsapp: "https://wa.me/5492215362423?text=%C2%A1Hola!%20Quiero%20hacer%20una%20consulta%20t%C3%A9cnica.",
+  whatsapp: whatsappLink("¡Hola! Quiero hacer una consulta técnica."),
+  postventa: whatsappLink("Hola, Santi. Te escribo por el equipo que retiré del taller."),
+  googleProfile: "https://share.google/HTuT5In2GAcyRF3wq",
+  shareWorkshop: `https://wa.me/?text=${encodeURIComponent(
+    "Te paso el contacto de ComputaciónSS, servicio técnico en la ciudad de La Plata https://www.computacionss.com/"
+  )}`,
   instagram: "https://www.instagram.com/ComputacionSS/",
   facebook: "https://www.facebook.com/computacionSS/",
   linkedin: "https://www.linkedin.com/company/computacionss/",
