@@ -21,7 +21,7 @@ export default function Aftercare() {
               contá cómo fue tu experiencia con mi atención. Tu reseña ayuda a
               que más gente de La Plata conozca mi trabajo.
               <br />
-              <span className="text-amber">-Santi</span>
+              <span className="text-amber">  -Santi</span>
             </p>
             <div className="hero-actions">
               <a className="btn btn-ghost" href={LINKS.googleProfile} target="_blank" rel="noreferrer">
