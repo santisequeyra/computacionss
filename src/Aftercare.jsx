@@ -20,6 +20,8 @@ export default function Aftercare() {
               Me alegra que ya tengas tu compu de vuelta. Si tenés un minuto,
               contá cómo fue tu experiencia con mi atención. Tu reseña ayuda a
               que más gente de La Plata conozca mi trabajo.
+              <br />
+              <span className="text-amber">-Santi</span>
             </p>
             <div className="hero-actions">
               <a className="btn btn-ghost" href={LINKS.googleProfile} target="_blank" rel="noreferrer">
@@ -50,6 +52,7 @@ export default function Aftercare() {
       <footer className="footer">
         <p>
           El trabajo tiene 30 días de garantía sobre la falla por la que me trajiste el equipo.
+          <br />
           Cualquier duda que tengas, no dudes en escribirme!
         </p>
         <a className="btn btn-ghost btn-sm" href={LINKS.postventa} target="_blank" rel="noreferrer">
