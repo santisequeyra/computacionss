@@ -17,9 +17,9 @@ export default function Aftercare() {
           <div className="hero-content">
             <h1 id="thanks">Gracias por <span className="text-pink">la confianza.</span></h1>
             <p className="hero-text">
-              Me alegra que ya tengas tu compu de vuelta. Si querés recomendar
-              el taller, acá tenés mi perfil de Google y mis datos de contacto.
-              <br />Santi
+              Me alegra que ya tengas tu compu de vuelta. Si tenés un minuto,
+              contá cómo fue tu experiencia con mi atención. Tu reseña ayuda a
+              que más gente de La Plata conozca mi trabajo.
             </p>
             <div className="hero-actions">
               <a className="btn btn-ghost" href={LINKS.googleProfile} target="_blank" rel="noreferrer">
@@ -48,7 +48,10 @@ export default function Aftercare() {
       </main>
 
       <footer className="footer">
-        <p>El trabajo tiene 30 días de garantía sobre la falla por la que me trajiste el equipo.</p>
+        <p>
+          El trabajo tiene 30 días de garantía sobre la falla por la que me trajiste el equipo.
+          Cualquier duda que tengas, no dudes en escribirme!
+        </p>
         <a className="btn btn-ghost btn-sm" href={LINKS.postventa} target="_blank" rel="noreferrer">
           <WhatsAppIcon className="btn-icon" />Escribime por WhatsApp
         </a>
